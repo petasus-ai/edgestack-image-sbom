@@ -1,0 +1,9 @@
+{
+  "signed": true,
+  "issuer": "https://token.actions.githubusercontent.com",
+  "identity": "Petasus AI Cloud build pipeline (GitHub Actions)",
+  "signedAt": "2026-12-15T08:30:59Z",
+  "tlogIndex": 4414714710,
+  "tlogID": "c0d23d6ad406973f9559f3ba2d1ca01f84147d8ffc5b8445c224f98b9591801d",
+  "digest": "sha256:3498e9bc85b986fd3bbb6feac9263de6c5568b258d93420c4e2cb1d6dca45ebb"
+}
